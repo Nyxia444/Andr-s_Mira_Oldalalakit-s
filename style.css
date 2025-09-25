@@ -1,0 +1,51 @@
+main {
+    /* tároló szülőelem*/
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    grid-template-areas:
+        "h h"
+        "n a"
+        "f f"
+}
+header{
+background-color: antiquewhite;
+grid-area: h;
+}
+nav{
+background-color: blueviolet;
+grid-area: n;
+text-decoration: none;
+}
+article{
+background-color: aquamarine;
+grid-area: a;
+padding: 10px;
+}
+footer{
+background-color: black;
+grid-area: f;
+text-align: center;
+color: azure;
+}
+nav li {
+    list-style-type: none;
+
+}
+nav a {
+    text-decoration: none;
+}
+@media screen and(max-width:600px){
+    
+    main{
+        width:80%;
+
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "h"
+        "h"
+        "a"
+        "f"
+
+
+    }
+}
